@@ -16,6 +16,8 @@
 
 > 用 Obsidian 写作，VitePress 发布。
 
+**English** → [Between Skin and Spirit](https://jeshurunlin.substack.com/) — essays on bodies, incarnation, and dying well.
+
 ---
 
 ## 最新文章
